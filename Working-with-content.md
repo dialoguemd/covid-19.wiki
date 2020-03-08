@@ -21,11 +21,23 @@ Each class represents a set of content files. Each class has its own subdirector
 
 ## Creating a new content file
 
+The content served to uses is stored in text files in https://github.com/dialoguemd/covid-19/tree/master/src/content.
+
+The files are placed in sub-sirectories. Each sub-directory corresponds to a "content class". A content class is a collection of content that will be served to all users that belong to a class. Which class a user belongs to is determined by the answers they provide.
+
 1. Decide on the class of your new file. Your content file needs to belong to an existing class.
 2. Navigate to the content subdirectory based on the class you have decided on
-3. Create a new file
+3. Create a new file. All content files follow the Markdown format.
 4. Propose it via a Pull Request
 
+Make sure to follow this format:
+```
+## Title
+
+Your content goes here
+
+[Source](https://link-to-the-source-of-the-content)
+```
 
 ## Don't forget
 - The content is bi-lingual so you will often make two changes. The naming scheme is `filename.md` is English and `filename.fr.md` is French

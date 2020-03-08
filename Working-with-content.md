@@ -2,6 +2,13 @@ All content is stored in [content](https://github.com/dialoguemd/covid-19/tree/m
 
 For example, the class `ca-qc` is the class of content that will be served to people who answered they are located in Quebec.
 
+## Content structure
+The structure of this project is based on the following concepts:
+
+The chatbot is composed of steps. Steps are chained. Each step specifies the next step. A step with a question (eg. "Do you have fever?" is followed by a step with a set of options (eg. Yes or No). The user selects an option and the system records a new fact (eg. Fever:Yes).
+All facts are used as input to the rules engine. The rules are used to classify the set of facts into classes. For example, if there is a rule that states that if the facts include Fever:Yes, then this set of facts must be classified as "high-risk".
+Each class represents a set of content files. Each class has its own subdirectory under src/content directory. A content file is a Markdown file that has a title, body and source. A filename of the content file must be in the form of `filename.{language-code}.md`.
+
 ## Updating an existing content file
 
 1. Navigate to the content subdirectory

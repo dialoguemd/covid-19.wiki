@@ -10,11 +10,9 @@ The answers users provide are classified into one or more classes using a set of
 - `Results` are generated from the rules being applied to those facts
 
 ## Adding rules
+All rules are in `rules/global.json`
 
-### Globally
-Add them to `rules/global.json`
-
-Example:
+For example:
 
 ```
 ...

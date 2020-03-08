@@ -5,7 +5,7 @@ The answers users provide are classified into one or more classes using a set of
 - [Walkthrough](https://github.com/CacheControl/json-rules-engine/blob/master/docs/walkthrough.md)
 
 ## Definitions
-- `Facts` are the values collected through the chat
+- `Facts` are the values (answers) collected through the chat
 - `Rules` are the evaluation of those facts
 - `Results` are generated from the rules being applied to those facts
 

@@ -11,3 +11,5 @@ This service personalizes information about the virus based on the user's indivi
 
 All content is sourced from publicly available information and is vetted by Canadian medical professionals.
 
+The project is created by [Dialogue](dialogue.co). Dialogue is the leading Canadian telemedicine provider pioneering virtual healthcare dedicated exclusively to the world's leading organizations. We drive real health outcomes through amazing healthcare experiences, an employee engagement playbook, and a relentless focus on patient safety and security.
+

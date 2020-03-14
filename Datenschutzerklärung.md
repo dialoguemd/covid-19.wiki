@@ -1,7 +1,7 @@
 Nachfolgend informieren wir Sie über die Verarbeitung personenbezogener Daten (nachfolgend „Daten“) im Zusammenhang mit der Nutzung der Anwendung „COVID-19“ (nachfolgend „Anwendung“).
 ## 1. Wer ist für die Datenverarbeitung verantwortlich?
 Verantwortlicher für die Verarbeitung Ihrer personenbezogenen Daten ist: 
-Dialogue Deuchland Group GmbH
+Dialogue Deutschland GmbH,
 Ohmstraße 11, 80802 München
 Bei Fragen zum Datenschutz wenden Sie sich bitte an unsere/n Datenschutzbeauftragte/n unter datenschutz@dialogue.co oder über unsere Postadresse mit dem Zusatz: „z. Hd. Datenschutzbeauftragte/r“.
 ## 2.	Wie und warum verarbeiten wir Ihre Daten?

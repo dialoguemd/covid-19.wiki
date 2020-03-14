@@ -1,7 +1,7 @@
 Nachfolgend informieren wir Sie über die Verarbeitung personenbezogener Daten (nachfolgend „Daten“) im Zusammenhang mit der Nutzung der Anwendung „COVID-19“ (nachfolgend „Anwendung“).
 ## 1. Wer ist für die Datenverarbeitung verantwortlich?
 Verantwortlicher für die Verarbeitung Ihrer personenbezogenen Daten ist: 
-Argumed Consulting Group GmbH
+Dialogue Deuchland Group GmbH
 Ohmstraße 11, 80802 München
 Bei Fragen zum Datenschutz wenden Sie sich bitte an unsere/n Datenschutzbeauftragte/n unter datenschutz@dialogue.co oder über unsere Postadresse mit dem Zusatz: „z. Hd. Datenschutzbeauftragte/r“.
 ## 2.	Wie und warum verarbeiten wir Ihre Daten?
@@ -21,7 +21,7 @@ Alle relevanten Datenübertragungen finden ausschließlich verschlüsselt statt.
 ## 6.	Welche Rechte haben Sie?
 Widerruf
 Sie haben jederzeit das Recht, gemäß Art. 7 Abs. 3 DSGVO Ihre Einwilligung in die Datenverarbeitung mit Wirkung für die Zukunft zu widerrufen. Beachten Sie bitte, dass dadurch die Rechtmäßigkeit der Verarbeitung bis zum Zeitpunkt des Widerrufs unberührt bleibt. Ihren Widerruf können Sie per E-Mail oder Post gegenüber unserem Datenschutzbeauftragten erklären. Bei grundsätzlichen Fragen zur Verarbeitung Ihrer Daten oder zum Zwecke des Widerrufs wenden Sie sich bitte an
-Argumed Consulting Group GmbH
+Dialogue Deuchland GmbH
 Ohmstraße 11, 80802 München
 datenschutz@dialogue.co
 Für den Fall der Übermittlung per E-Mail: Bitte beachten Sie, dass die Übertragung unverschlüsselter E-Mails unsicher ist. Unbefugte können die übermittelten Informationen zur Kenntnis nehmen und manipulieren, ohne dass Absender und Empfänger der E-Mail dies bemerken.

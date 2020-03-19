@@ -18,14 +18,17 @@ Each class represents a set of content files. Each class has its own subdirector
 4. Click on "Preview changes" to make sure that the changes are formatted properly.
 5. Describe your change and make sure to select "Create a *new branch*"
 ![Submit a PR](https://github.com/dialoguemd/covid-19/raw/master/docs/content-pr.png)
-6. Click on "Propose file change"
+7. Click on "Propose file change"
 
 ## Updating multiple content files
 
-1. 
+1. Navigate to the file that you want to edit
+2. Important: make sure that you are on the same branch as you created in the previous step.
+3. Edit the file and save your change
+4. Repeat Steps 1-3 for all of the files that you wish to edit
 
 ## Create a pull request
-Once you are ready with all of your changes, you can 
+Once you are ready with all of your changes, you will need to create a Pull Request to get your changes approved before adding to Master.
 
 ## Creating a new content file
 

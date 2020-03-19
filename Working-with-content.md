@@ -16,19 +16,29 @@ Each class represents a set of content files. Each class has its own subdirector
 3. Click on the edit button
 ![Edit button](https://github.com/dialoguemd/covid-19/raw/master/docs/content-edit.png)
 4. Click on "Preview changes" to make sure that the changes are formatted properly.
+![Preview Changes](https://github.com/dialoguemd/covid-19/raw/master/docs/content-preview_changes.png)
 5. Describe your change and make sure to select "Create a *new branch*"
-![Submit a PR](https://github.com/dialoguemd/covid-19/raw/master/docs/content-pr.png)
-7. Click on "Propose file change"
+![Submit a PR](https://github.com/dialoguemd/covid-19/raw/master/docs/content-commit_changes.png)
+7. Click on "Commit changes" and take note of your `branch name`. In the image, the branch name is `feat/wiki-tutorial`.
+
+If you want to update multiple files, go to the step [updating multiple content files](#updating-multiple-content-files). If that is the only change that you wish to make, performs the steps under [creating a pull request](#creating-a-pull-request).
 
 ## Updating multiple content files
 
 1. Navigate to the file that you want to edit
-2. Important: make sure that you are on the same branch as you created in the previous step.
-3. Edit the file and save your change
-4. Repeat Steps 1-3 for all of the files that you wish to edit
+2. **Important:** make sure that you are on the same branch as you created in the previous step.
+![Switching branches](https://github.com/dialoguemd/covid-19/raw/master/docs/content-switching_branches.png)
+3. Edit the file and save your changes. Make sure to select `commit directly to the branch`.
+![Save to branch](https://github.com/dialoguemd/covid-19/raw/master/docs/content-adding_to_an_existing_branch.png)
+4. Repeat Steps 1-3 for all of the files that you wish to edit and when you are ready, perform the steps under [creating a pull request](#creating-a-pull-request).
 
-## Create a pull request
-Once you are ready with all of your changes, you will need to create a Pull Request to get your changes approved before adding to Master.
+## Creating a pull request
+Once you are happy with all of your changes, you will need to create a pull request (PR) to get your file changes from `your branch` merged into `master`. Once your PR will be created, the team will review it and if they approve of your changes, they will merge your PR into `master`. Then, your changes will become available on the website.
+
+1. Make sure that you check that your pull request shows `master` on the left and `your branch` on the top right.
+2. Additionally, to follow the convention, make sure that your PR starts with `feat:` for all content changes.
+3. Click on "submit pull request" and you're all set!
+![Create a PR](https://github.com/dialoguemd/covid-19/raw/master/docs/content-creating_PR.png)
 
 ## Creating a new content file
 

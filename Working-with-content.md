@@ -1,4 +1,4 @@
-All content is stored in [content](https://github.com/dialoguemd/covid-19/tree/master/src/content) directory. Each content file belongs to a class. The name of the class is the name of the sub-directory.
+All content is stored in [content](https://github.com/dialoguemd/covid-19/tree/master/src/regions/ca/info) directory. Each content file belongs to a class. The name of the class is the name of the sub-directory.
 
 For example, the class `ca-qc` is the class of content that will be served to people who answered they are located in Quebec.
 
@@ -15,9 +15,17 @@ Each class represents a set of content files. Each class has its own subdirector
 2. Click on a file you want to edit
 3. Click on the edit button
 ![Edit button](https://github.com/dialoguemd/covid-19/raw/master/docs/content-edit.png)
-4. Describe your change and make sure to select "Create a *new branch*"
+4. Click on "Preview changes" to make sure that the changes are formatted properly.
+5. Describe your change and make sure to select "Create a *new branch*"
 ![Submit a PR](https://github.com/dialoguemd/covid-19/raw/master/docs/content-pr.png)
-5. Click on "Propose file change"
+6. Click on "Propose file change"
+
+## Updating multiple content files
+
+1. 
+
+## Create a pull request
+Once you are ready with all of your changes, you can 
 
 ## Creating a new content file
 

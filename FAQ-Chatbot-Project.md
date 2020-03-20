@@ -23,8 +23,9 @@ https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-
 https://www.health.gov.au/resources/publications/coronavirus-covid-19-frequently-asked-questions
 
 
-dataset https://github.com/echen102/COVID-19-TweetID 
-paper https://arxiv.org/pdf/2003.07372.pdf
+## Twitter
+- dataset https://github.com/echen102/COVID-19-TweetIDs
+- paper https://arxiv.org/pdf/2003.07372.pdf
 
 ## COVID-français:
 https://www.who.int/fr/emergencies/diseases/novel-coronavirus-2019/advice-for-public/q-a-coronaviruses (multilingual)

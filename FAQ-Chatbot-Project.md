@@ -21,8 +21,10 @@ https://www.cdc.gov/coronavirus/2019-ncov/faq.html
 https://covid-19.dimensions.ai
 https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov
 https://www.health.gov.au/resources/publications/coronavirus-covid-19-frequently-asked-questions
-## John Hopkins U: 
-@alexissmirnov TODO
+
+
+dataset https://github.com/echen102/COVID-19-TweetID 
+paper https://arxiv.org/pdf/2003.07372.pdf
 
 ## COVID-français:
 https://www.who.int/fr/emergencies/diseases/novel-coronavirus-2019/advice-for-public/q-a-coronaviruses (multilingual)

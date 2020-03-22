@@ -11,8 +11,9 @@ Several approaches are considered, but at the high level we intend to create a l
 # Workstreams
 The overall project is separated in workstreams. Each workstream can advance somewhat in parallel and different strategies can be explored within the workstream. Each workstream is roughly responsible for a specific step in the training and inference pipeline. 
 
-## Milestone 1
+## [Milestone 1](https://github.com/dialoguemd/covid-19/milestone/1)
 Do the absolute minimum to get the end-to-end question-answering system up the running on covid19.dialogue.co
+
 
 ## Milestone 2
 Prioritize the next steps based on our view of the potential gain, and how much we can parallelize.

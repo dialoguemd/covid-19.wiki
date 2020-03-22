@@ -24,7 +24,7 @@ The work is coordinated on [Slack](https://covid19-task-force.slack.com) `#covi1
 ## Corpus construction
 The goal is to have the cleanest, most comprehensive corpus possible.
 
-- **Scrape FAQ pages.** Given a publicly accessible website (quebec.ca) to have a complete and continuous source of content in a machine-readable format.
+- **[Scrape FAQ pages](https://github.com/dialoguemd/covid-19/issues/250)** Given a publicly accessible website (quebec.ca) to have a complete and continuous source of content in a machine-readable format.
 - **Crawl referred pages.** Given a FAQ page, determine which links to crawl and how to parse the content. 
 - **Merge/resolve duplicated content.** Detect duplicated content and resolve it.
 

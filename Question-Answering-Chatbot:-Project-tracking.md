@@ -19,7 +19,7 @@ Do the absolute minimum to get the end-to-end question-answering system up the r
 Prioritize the next steps based on our view of the potential gain, and how much we can parallelize.
 
 ## How we work
-The work is coordinated on (slack)(https://covid19-task-force.slack.com) `#covi1d19-chatbot` channel. The work items are logged as GitHub [issues](https://github.com/dialoguemd/covid-19/issues). The work is tracked on the [project page](https://github.com/dialoguemd/covid-19/projects/1)
+The work is coordinated on [Slack](https://covid19-task-force.slack.com) `#covi1d19-chatbot` channel. The work items are logged as GitHub [issues](https://github.com/dialoguemd/covid-19/issues). The work is tracked on the [project page](https://github.com/dialoguemd/covid-19/projects/1)
 
 ## Corpus construction
 The goal is to have the cleanest, most comprehensive corpus possible.

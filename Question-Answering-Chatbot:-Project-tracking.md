@@ -72,8 +72,8 @@ The goal here is to build the language model the best suited to represent langua
 
 ## Inference
 Given the user input, retrieve the answer
-
-- *ElasticSearch Text Index.* will serve as a baseline model.
+- Experiment with Google search as a baseline for answer retrieval.
+- **Baseline: ElasticSearch Text Index.** will serve as a baseline model.
 - Paragraph retrieval. Given a question, retrieve a relevant paragraph
 - Document retrieval.  Given a question, retrieve a relevant document
 - Use Covid QA annotations to get accuracy numbers (F1)

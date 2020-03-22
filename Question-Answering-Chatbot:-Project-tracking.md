@@ -27,8 +27,8 @@ The goal is to have the cleanest, most comprehensive corpus possible.
 - **Crawl referred pages.** Given a FAQ page, determine which links to crawl and how to parse the content. 
 - **Merge/resolve duplicated content.** Detect duplicated content and resolve it.
 
-## Passage extraction
-The goal is to property segment the corpus into sections (passages) that are focused on a single question/topic.
+## Passage extraction (answer corpus)
+The goal is to property segment the corpus into sections (passages) that are focused on a single question/topic. Corpus on which questions will be answered. This can be a subset of Covid Corpus. Only trusted channels will be here, e.g., Quebec, Canada, CDC, and other countries.
 
 Several approaches can be explored:
 - Treat all paragraphs under a heading as one passage.
@@ -38,35 +38,54 @@ Several approaches can be explored:
 ## Master question generation
 The goal is to have the biggest set of master questions, accurately mapped to properly defined answer passage.
 
-- Heuristic based (combine header, the first sentence in a paragraph, etc.)
+- Heuristic-based (combine header, the first sentence in a paragraph, etc.)
 - Increase similarity of master questions (convert text to lowercase, re-write)
-- Generate questions using a generative model based on a text passage
+- Generate questions using a generative model based on a text passage.
 
-## Dataset engineering: 
-the goal is to have biggest, most current datasets
-Topics dataset
-User questions dataset
-Tweets
-Question tweets
-Questions generated via linguistic rules and vocabularies
+## Dataset engineering
+The goal is to have the biggest, most current training and test datasets.
 
-##Labelling
-goal is to setup effective and time-efficient labelling setup for human labelers
+- Topics dataset. List of topics or question clusters.
+- User questions dataset. Collect questions that users are asking about COVID.
+- Translate user questions using DeepL
+- Tweets that mention COVID.
+- Questions that people ask on Twitter.
+- Questions generated via linguistic rules and vocabularies
 
-Label user questions with high-level topics
-Label user questions with master questions
-Verify the mapping between master question and the answer
-LM fine-tuning: goal is to create an LM better suited for downstream training
-Content of answers (the full corpus)
-Tweets
-User questions
+## Labelling/annotations
+The goal is to set up an effective and time-efficient labelling setup for human labellers
+- Label user questions as complete and answerable and questions that cannot be answered in their current form (incomplete, lack of content such as personal medical history, geo location, etc.)
+- Label user questions with high-level topics (cluster).
+- **Covid QA annotations** Label user questions with master questions. Annotate reasonably sized corpus in the same format as NaturalQuestions, i.e., question paired with a paragraph. This will be on top of Covid Answers Corpus. 
+- Create a test set of QA annotations
+- Create a training set of QA annotations for fine-tuning (also contains unanswerable questions).
+- Verify the mapping between the master question and the answer
+- Create a labelling step in the chatbot to ask users if the answer is good or not.
 
 ## Language Model
+The goal here is to build the language model the best suited to represent language (English and French) that is used when talking about COVID and related subjects.
 
-## Inference: given the model, retrieve the closest master question
-Index BERT-encodings of master questions, look up the closest based on the user question as the key
-Encode (master-question, user-question) together and select one with the biggest entanglement?
+- **Covid Language Model Corpus.** Collect a large corpus of text talking about Covid. The most relevant corpus is probably directives from government agencies. Scientific literature is also fine (AI2 has already released this), Twitter.
+- **Covid Bert**. Since Bert is trained on BookCorpus and Wikipedia it may not work well for Covid language. Continue Bert training on large Covid corpus.
+- Translate NaturalQuestions corpus to Franch.
+- Domain-adapt distillBert to large Covid corpus.
+
+## Inference
+Given the user input, retrieve the answer
+
+- *ElasticSearch Text Index.* will serve as a baseline model.
+- Paragraph retrieval. Given a question, retrieve a relevant paragraph
+- Document retrieval.  Given a question, retrieve a relevant document
+- Use Covid QA annotations to get accuracy numbers (F1)
+- **Re-rank tf/idf using Bert.** Given top-10 search results, use Bert to rank the best possible answer. The model trained on NaturalQuestions.
+- **Encoding similarity ranking**. Index BERT-encodings of master questions, look up the closest based on the user question as to the key
+- **Bert Span based QA model**. Above models give a whole paragraph as an answer. This model helps identifying spans which are more direct answers. We can bold these spans in the paragraph
 
 ## Application integration
+- Improve ES document structure to have all the data the app needs to display the answer.
+- Integrate ES API into Rasa policy
+- Call Rasa the app to get the answer
 
 ## Deployment
+- Deploy ElasticSearch service
+- Setup indexing pipeline (GitHub, CircleCI)
